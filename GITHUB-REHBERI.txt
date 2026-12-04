@@ -1,0 +1,16 @@
+GITHUB PAGES'E YUKLEME (ucretsiz, 5 dakika)
+1) github.com'da giris yapin > sag ustte + > "New repository". Ad: derkenar (herkese acik / Public). "Create repository".
+2) Acilan sayfada "uploading an existing file" baglantisina tiklayin.
+3) ZIP'i once bilgisayarda CIKARIN. Cikan klasorun ICINDEKI dosyalarin hepsini (index.html, app.js, standard_fonts klasoru vb.) secip surukleyin.
+   Klasorun kendisini DEGIL, icindekileri yukleyin. Boylece index.html deponun en ustunde olur.
+   Not: ".nojekyll" gizli dosyadir; gorunmuyorsa sorun degil, yoksa yeni dosya olusturup adini .nojekyll yapabilirsiniz.
+4) Asagida "Commit changes" tiklayin.
+5) Settings > Pages > "Build and deployment": Source = "Deploy from a branch", Branch = main, klasor = / (root) > Save.
+6) 1-2 dakika bekleyin. Adres: https://KULLANICIADINIZ.github.io/derkenar/
+7) Bu adresi telefon/tablette Chrome'da (iPhone/iPad'de Safari'de) acin:
+   - Android Chrome: menu (uc nokta) > "Uygulamayi yukle" / "Ana ekrana ekle"
+   - iPhone/iPad Safari: Paylas > "Ana Ekrana Ekle"
+   - Windows/Mac Chrome veya Edge: adres cubugundaki "Yukle" simgesi
+Ilk acilistan sonra internetsiz de calisir.
+Guncelleme: dosyalari ayni sekilde ustune yukleyin; uygulama bir sonraki acilista kendini yeniler.
+Not: cmaps klasoru yoktur; yalnizca Cince/Japonca/Korece PDF'lerde yazi gorunumunu etkiler.
